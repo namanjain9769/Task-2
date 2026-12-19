@@ -1,0 +1,24 @@
+[
+    {
+        "name": "Naman Jain",
+        "roll_number": "57",
+        "marks": [
+            70.0,
+            80.0,
+            60.0,
+            78.0,
+            78.0
+        ]
+    },
+    {
+        "name": "Sandeep Saini",
+        "roll_number": "45",
+        "marks": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+        ]
+    }
+]
